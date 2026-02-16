@@ -16,17 +16,17 @@
 }
 
 .sidebar {
-  /* border: 1px solid black; */
+  border: 1px solid black;
 }
 
 .main {
   flex-grow: 2;
-  /* border: 1px solid black; */
+  border: 1px solid black;
 }
 
 .calendar {
   flex-grow: 1;
-  /* border: 1px solid black; */
+  border: 1px solid black;
 }
 
 
