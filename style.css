@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+.wrapper {
+  padding: 10px;
+  border: 1px solid red;
+  display: flex;
+  justify-content: space-between;
+  background-color: #fdfdfd;
+  height: 100vh;
+}
+
+.sidebar {
+  /* border: 1px solid black; */
+}
+
+.main {
+  flex-grow: 2;
+  /* border: 1px solid black; */
+}
+
+.calendar {
+  flex-grow: 1;
+  /* border: 1px solid black; */
+}
+
+
+.main__cards
